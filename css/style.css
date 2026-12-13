@@ -100,6 +100,10 @@ a:focus-visible {
   outline-offset: 1px;
 }
 
+[aria-invalid="true"] {
+  border-color: var(--couleur-erreur);
+}
+
 .erreur {
   min-height: 1.15rem;
   font-size: 0.85rem;
