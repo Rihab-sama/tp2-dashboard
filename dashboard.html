@@ -8,12 +8,110 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
   <script src="js/dashboard.js" defer></script>
 </head>
-<body>
-  <header>
-    <h1>Tableau de bord</h1>
+<body class="page">
+  <header class="entete">
+    <h1 class="entete__titre">Suivi des étudiants</h1>
+    <a class="entete__deconnexion" href="login.html">Déconnexion</a>
   </header>
-  <main>
-    <p>Contenu du tableau de bord à venir (Partie D).</p>
+
+  <nav class="menu" aria-label="Navigation principale">
+    <ul class="menu__liste">
+      <li class="menu__item">
+        <a class="menu__lien menu__lien--actif" href="#statistiques">Vue d'ensemble</a>
+      </li>
+      <li class="menu__item">
+        <a class="menu__lien" href="#graphiques">Graphiques</a>
+      </li>
+      <li class="menu__item">
+        <a class="menu__lien" href="#inscriptions">Inscriptions</a>
+      </li>
+    </ul>
+  </nav>
+
+  <main class="contenu">
+    <section class="stats" id="statistiques" aria-label="Statistiques générales">
+      <article class="carte">
+        <h2 class="carte__titre">Étudiants</h2>
+        <p class="carte__valeur">124</p>
+      </article>
+      <article class="carte">
+        <h2 class="carte__titre">Présence</h2>
+        <p class="carte__valeur">92 %</p>
+      </article>
+      <article class="carte">
+        <h2 class="carte__titre">Moyenne</h2>
+        <p class="carte__valeur">13,4</p>
+      </article>
+      <article class="carte">
+        <h2 class="carte__titre">TP rendus</h2>
+        <p class="carte__valeur">87 %</p>
+      </article>
+    </section>
+
+    <section class="graphiques" id="graphiques" aria-label="Graphiques de suivi">
+      <article class="graphique-carte">
+        <h2 class="graphique-carte__titre">Inscriptions par mois</h2>
+        <div class="graphique">
+          <canvas id="graph-inscriptions"></canvas>
+        </div>
+      </article>
+
+      <article class="graphique-carte">
+        <h2 class="graphique-carte__titre">Répartition par filière</h2>
+        <div class="graphique">
+          <canvas id="graph-filieres"></canvas>
+        </div>
+      </article>
+    </section>
+
+    <section class="tableau-section" id="inscriptions" aria-labelledby="titre-inscriptions">
+      <h2 class="tableau-section__titre" id="titre-inscriptions">Dernières inscriptions</h2>
+      <div class="tableau-conteneur">
+        <table class="tableau">
+          <caption class="tableau__legende">Les 5 dernières inscriptions enregistrées</caption>
+          <thead class="tableau__entete">
+            <tr>
+              <th scope="col">Nom</th>
+              <th scope="col">E-mail</th>
+              <th scope="col">Filière</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody class="tableau__corps">
+            <tr>
+              <td>Lina Benali</td>
+              <td>lina.benali@univ.fr</td>
+              <td>DMN</td>
+              <td>12/12/2026</td>
+            </tr>
+            <tr>
+              <td>Yanis Moreau</td>
+              <td>yanis.moreau@univ.fr</td>
+              <td>Informatique</td>
+              <td>11/12/2026</td>
+            </tr>
+            <tr>
+              <td>Chloé Martin</td>
+              <td>chloe.martin@univ.fr</td>
+              <td>Design</td>
+              <td>10/12/2026</td>
+            </tr>
+            <tr>
+              <td>Lucas Bernard</td>
+              <td>lucas.bernard@univ.fr</td>
+              <td>DMN</td>
+              <td>09/12/2026</td>
+            </tr>
+            <tr>
+              <td>Sarah Petit</td>
+              <td>sarah.petit@univ.fr</td>
+              <td>Communication</td>
+              <td>08/12/2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
   </main>
 </body>
 </html>
