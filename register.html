@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription — Suivi des étudiants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body>
+  <main class="auth">
+    <section class="auth__carte" aria-labelledby="titre-inscription">
+      <h1 class="auth__titre" id="titre-inscription">Inscription</h1>
+
+      <form class="formulaire" id="inscription" novalidate>
+        <div class="formulaire__groupe">
+          <label class="formulaire__label" for="nom">Nom complet</label>
+          <input class="formulaire__champ" id="nom" name="nom" type="text" autocomplete="name" required>
+          <small class="erreur" id="err-nom"></small>
+        </div>
+
+        <div class="formulaire__groupe">
+          <label class="formulaire__label" for="email">E-mail</label>
+          <input class="formulaire__champ" id="email" name="email" type="email" autocomplete="email" required>
+          <small class="erreur" id="err-email"></small>
+        </div>
+
+        <div class="formulaire__groupe">
+          <label class="formulaire__label" for="mot-de-passe">Mot de passe</label>
+          <input class="formulaire__champ" id="mot-de-passe" name="mot-de-passe" type="password" autocomplete="new-password" minlength="8" required>
+          <small class="erreur" id="err-mot-de-passe"></small>
+        </div>
+
+        <div class="formulaire__groupe">
+          <label class="formulaire__label" for="confirmation">Confirmation du mot de passe</label>
+          <input class="formulaire__champ" id="confirmation" name="confirmation" type="password" autocomplete="new-password" minlength="8" required>
+          <small class="erreur" id="err-confirmation"></small>
+        </div>
+
+        <button class="formulaire__bouton" type="submit">S'inscrire</button>
+      </form>
+
+      <p class="auth__lien">
+        Déjà un compte ? <a href="login.html">Se connecter</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
